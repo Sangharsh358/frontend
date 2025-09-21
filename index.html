@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Youth Wellness App</title>
+    <style>
+        .hidden { display: none; }
+        .news-item { margin-bottom: 15px; padding: 10px; border: 1px solid #ddd; }
+    </style>
+</head>
+<body>
+    <!-- Add your HTML structure here with all the elements your JavaScript expects -->
+    <div id="mood-input-section">
+        <textarea id="mood-input" placeholder="How are you feeling today?"></textarea>
+        <button id="submit-mood-btn">Submit Mood</button>
+    </div>
+    
+    <div id="mood-response-area" class="hidden"></div>
+    <div id="crisis-helpline" class="hidden">
+        <p>If you need immediate help, call: <span id="helpline-number"></span></p>
+        <a id="helpline-link" href="#">More resources</a>
+    </div>
+    
+    <div id="music-player-section" class="hidden">
+        <div id="music-player-embed"></div>
+    </div>
+    
+    <div id="weather-mood-tip" class="hidden">
+        <div id="weather-info"></div>
+        <div id="weather-suggestion"></div>
+    </div>
+    
+    <div id="daily-health-tip" class="hidden">
+        <h2 id="tip-title"></h2>
+        <p id="tip-content"></p>
+    </div>
+    
+    <div id="news-gov-schemes" class="hidden">
+        <h2>Latest Updates</h2>
+        <div id="news-feed"></div>
+    </div>
+    
+    <div id="coding-challenge" class="hidden">
+        <h2>Coding Challenge</h2>
+        <div id="flashcard-area">
+            <p id="flashcard-question"></p>
+            <input type="text" id="flashcard-answer-input">
+            <button id="submit-flashcard-btn">Submit Answer</button>
+            <button id="next-flashcard-btn">Next Question</button>
+            <p id="flashcard-feedback"></p>
+        </div>
+    </div>
+
+    <!-- Include your JavaScript -->
+    <script>
+        // Your JavaScript code here
+        // --- Configuration ---
+        const BACKEND_URL = 'https://your-backend-service-XXXX.cloudrun.app/api';
+        const USER_ID = 'demo_youth_user';
+        
+        // The rest of your JavaScript code exactly as you provided
+        // ... (all your functions)
+    </script>
+</body>
+</html>
